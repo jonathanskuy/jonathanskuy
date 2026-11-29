@@ -64,7 +64,7 @@
 [![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)](#)
 [![LaTeX](https://img.shields.io/badge/LaTeX-00A0A0?logo=latex&logoColor=fff)](#)
 
-## Featured Projects 🌟
+## Featured Projects
 
 <div align="left">
   
