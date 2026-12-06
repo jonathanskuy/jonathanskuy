@@ -116,7 +116,7 @@
 </div>
 
 ## Connect with Me
-[**Website**](https://indarto.me)
+[**Website**](https://indarto.me) ( nothin to see for now :) )
 
 [**Email**](jonathanindarto1001@gmail.com) | [**LinkedIn**](https://linkedin.com/in/m-jonathan-indarto) | [**Instagram**](https://instagram.com/jonathanindrto)
 
