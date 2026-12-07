@@ -124,6 +124,8 @@
 
 **Currently Learning:** JP🇯🇵, CN🇨🇳
 
+[Profile Pic Source](https://x.com/gmnskdy/status/1769215062248685571?a=DtuPHqDZglXc1Rf4RwE&s=20)
+
 [![Transfergit card](https://transfergit.com/api/svg/jonathanskuy/readme)](https://transfergit.com/jonathanskuy)
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31vigmzvmm5t2augf7abnu6htp4a&cover_image=true&theme=spotify-embed&show_offline=false&background_color=080b0f&interchange=false&profanity=false&hide_remaster=false&mode=dark&bar_color=ff8000&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
