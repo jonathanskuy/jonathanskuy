@@ -140,7 +140,7 @@
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
           stroke-dashoffset="0"
-          size="51.040300187831974"
+          size="51.03639413087869"
           data-testid="lang-donut"
         />
       </g>
@@ -154,8 +154,8 @@
           stroke="#3178c6"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="256.5565313713771"
-          size="22.584899911162484"
+          stroke-dashoffset="256.53689738765075"
+          size="22.59082440198403"
           data-testid="lang-donut"
         />
       </g>
@@ -169,8 +169,8 @@
           stroke="#663399"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="370.08062040012726"
-          size="9.228300971776564"
+          stroke-dashoffset="370.09076615534684"
+          size="9.227594740248826"
           data-testid="lang-donut"
         />
       </g>
@@ -184,8 +184,8 @@
           stroke="#f1e05a"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="416.4671204610053"
-          size="9.088034974228536"
+          stroke-dashoffset="416.47371630937806"
+          size="9.087339477100343"
           data-testid="lang-donut"
         />
       </g>
@@ -199,8 +199,8 @@
           stroke="#e34c26"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="462.1485667179709"
-          size="6.156540000486388"
+          stroke-dashoffset="462.151666616474"
+          size="6.156068847382104"
           data-testid="lang-donut"
         />
       </g>
@@ -214,8 +214,8 @@
           stroke="#89e051"
           stroke-width="25"
           stroke-dasharray="502.6548245743669"
-          stroke-dashoffset="493.09471205726646"
-          size="1.9019239545140474"
+          stroke-dashoffset="493.0954436819598"
+          size="1.9017784024060107"
           data-testid="lang-donut"
         />
       </g>
@@ -235,7 +235,7 @@
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript 22.58%
+        TypeScript 22.59%
       </text>
     </g>
   </g><g transform="translate(0, 50)">
